@@ -39,6 +39,14 @@
       "expectedLabel": "2027-04-08",
       "trailerId": "",
       "note": "Automatikusan felvéve a RAWG.io alapján - ellenőrizd a platformot (lehet Switch 2-exkluzív is), és ha van, tölts fel trailert."
+    },
+    {
+      "title": "Fate/Extra Record",
+      "platform": "Nintendo Switch",
+      "releaseDate": "2027-01-28",
+      "expectedLabel": "2027-01-28",
+      "trailerId": "",
+      "note": "Automatikusan felvéve a RAWG.io alapján - ellenőrizd a platformot (lehet Switch 2-exkluzív is), és ha van, tölts fel trailert."
     }
   ]
 }
